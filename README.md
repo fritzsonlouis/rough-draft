@@ -1,5 +1,7 @@
-# rough-draft
+# Personal website draft
 
-HTML & CSS 
+An early HTML and CSS draft with navigation and a contact form.
 
-Images has to be redone, positioning and other thigns as well. 
+[View contact.html](contact.html)
+
+The form uses `mailto:` and depends on a local email application. Inspect the fields without submitting personal information. Image placement and spacing were still in progress.
